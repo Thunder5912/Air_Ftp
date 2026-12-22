@@ -6,54 +6,20 @@ License: Apache-2.0
 AuthorName: Thunder5912
 SourceCode: https://github.com/Thunder5912/Air_Ftp
 IssueTracker: https://github.com/Thunder5912/Air_Ftp/issues
-Changelog: https://github.com/Thunder5912/Air_Ftp/releases
+RepoType: git
+Repo: https://github.com/Thunder5912/Air_Ftp.git
 
 AutoName: AirFTP
-Summary: Wi-Fi & hotspot FTP server with mDNS auto-discovery for VLC on Android TV
-
-Description: |-
-    AirFTP turns your Android phone into a lightweight, zero-dependency local FTP
-    server with automatic mDNS / DNS-SD (_ftp._tcp.) discovery so VLC Player on
-    Android TV can browse and stream your files without typing changing IP
-    addresses.
-
-    * Works on both Router Wi-Fi and Mobile Hotspot (SoftAP) with a direct
-      pure-Java mDNS responder bound to 224.0.0.251:5353 on hotspot and LAN
-      interfaces.
-    * Embedded RFC 959 + RFC 3659 FTP server on port 2121 (configurable) with
-      UTF-8, PASV/EPSV, MLSD/LIST, and byte-range REST seeking for smooth video
-      scrubbing in VLC.
-    * Customizable server name, folder scoping (All Storage, Movies, Download,
-      DCIM, Music), anonymous or credential login, and Read-Only safety mode.
-    * Persistent foreground service with ongoing Stop notification, Wi-Fi
-      MulticastLock, and optional WakeLock.
-    * No ads, no trackers, no cloud servers, and no proprietary SDKs.
 
 Builds:
-  - versionName: '1.0'
+  - versionName: 1.0.0
     versionCode: 1
-    commit: v1.0
+    commit: 0000000000000000000000000000000000000000
     subdir: app
     gradle:
       - yes
-    prebuild:
-      # Strip proprietary/unused AI Studio plugins & signingConfigs for clean FOSS build
-      - sed -i '/google\.devtools\.ksp/d; /libs\.plugins\.secrets/d; /libs\.plugins\.google\.services/d' ../build.gradle.kts
-      - sed -i '/GoogleServicesPlugin/d; /google\.devtools\.ksp/d; /libs\.plugins\.secrets/d; /libs\.plugins\.google\.services/d' build.gradle.kts
-      - sed -i '/^secrets {/,/^}/d' build.gradle.kts
-      - sed -i '/^googleServices {/d' build.gradle.kts
-      - sed -i '/^  signingConfigs {/,/^  }/d' build.gradle.kts
-      - sed -i '/signingConfig = signingConfigs/d' build.gradle.kts
-      - sed -i '/googleServices\.missing\.passthrough/d' ../gradle.properties
-
-MaintainerNotes: |-
-    * Core FTP server and direct hotspot mDNS responder are zero-dependency Java.
-    * MANAGE_EXTERNAL_STORAGE is required for the core purpose of serving user-chosen
-      internal storage folders over local FTP (Android 11+); older versions fall back
-      to READ_EXTERNAL_STORAGE.
-    * Reproducible build friendly: dependenciesInfo is disabled for both APK and bundle.
 
 AutoUpdateMode: Version v%v
 UpdateCheckMode: Tags
-CurrentVersion: '1.0'
+CurrentVersion: 1.0.0
 CurrentVersionCode: 1

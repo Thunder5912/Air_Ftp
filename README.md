@@ -67,7 +67,7 @@ Standard local FTP apps usually fail in two common living-room setups:
 app/src/
 ├── main/
 │   ├── AndroidManifest.xml                  # Permissions & Foreground Service declaration
-│   ├── java/com/example/
+│   ├── java/com/thunder5912/airftp/
 │   │   ├── MainActivity.kt                  # Edge-to-edge host, adaptive nav & permission flows
 │   │   ├── service/                         # Core Java server & discovery engine
 │   │   │   ├── EmbeddedFtpServer.java       # Zero-dependency RFC 959/3659 FTP server
@@ -82,7 +82,7 @@ app/src/
 │   │       ├── screens/                     # BroadcastScreen, SettingsScreen, ActivityScreen
 │   │       └── theme/                       # Material 3 colors, typography & shapes
 │   └── res/                                 # Strings, adaptive icon, bundled fonts, themes
-└── test/java/com/example/service/
+└── test/java/com/thunder5912/airftp/service/
     └── EmbeddedFtpServerTest.java           # Unit tests: FTP handshake, PASV/LIST, REST, hotspot & mDNS
 ```
 

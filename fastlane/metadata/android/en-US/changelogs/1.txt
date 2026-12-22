@@ -1,4 +1,4 @@
-Initial release:
+Initial release (1.0.0):
 • Embedded zero-dependency Wi-Fi & Mobile Hotspot FTP server (port 2121)
 • Dual mDNS / DNS-SD (_ftp._tcp.) broadcast via NsdManager + direct Hotspot mDNS responder
 • Anonymous or username/password login with Read-Only safety toggle
