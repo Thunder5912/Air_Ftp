@@ -1,9 +1,13 @@
-name: Build Android APK
+name: Build & Release Android APK
 
 on:
   push:
     branches: [ "main" ]
+    tags: [ "v*" ]
   workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   build:
@@ -48,11 +52,29 @@ jobs:
       - name: Grant execute permission for gradlew
         run: chmod +x gradlew
 
+      - name: Resolve Version
+        run: |
+          if [[ "${{ github.ref_type }}" == "tag" ]]; then
+            echo "VERSION_NAME=${GITHUB_REF_NAME#v}" >> $GITHUB_ENV
+          else
+            echo "VERSION_NAME=1.0.${{ github.run_number }}" >> $GITHUB_ENV
+          fi
+
       - name: Build Debug APK
-        run: ./gradlew assembleDebug
+        run: ./gradlew assembleDebug -PversionName=${{ env.VERSION_NAME }} -PversionCode=${{ github.run_number }}
+
+      - name: Rename APK with version
+        run: cp app/build/outputs/apk/debug/app-debug.apk app/build/outputs/apk/debug/AirFTP-v${{ env.VERSION_NAME }}.apk
 
       - name: Upload APK
         uses: actions/upload-artifact@v6
         with:
-          name: app-debug
-          path: app/build/outputs/apk/debug/app-debug.apk
+          name: AirFTP-v${{ env.VERSION_NAME }}
+          path: app/build/outputs/apk/debug/AirFTP-v${{ env.VERSION_NAME }}.apk
+
+      - name: Create GitHub Release
+        if: github.ref_type == 'tag'
+        uses: softprops/action-gh-release@v3
+        with:
+          generate_release_notes: true
+          files: app/build/outputs/apk/debug/AirFTP-v${{ env.VERSION_NAME }}.apk
