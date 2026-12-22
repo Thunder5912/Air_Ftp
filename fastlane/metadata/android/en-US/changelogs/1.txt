@@ -1,0 +1,7 @@
+Initial release:
+• Embedded zero-dependency Wi-Fi & Mobile Hotspot FTP server (port 2121)
+• Dual mDNS / DNS-SD (_ftp._tcp.) broadcast via NsdManager + direct Hotspot mDNS responder
+• Anonymous or username/password login with Read-Only safety toggle
+• Folder scoping (All Storage, Movies, Download, DCIM, Music)
+• Persistent foreground service with Stop notification, MulticastLock, and WakeLock
+• Live client list, transfer speed telemetry, and filterable event log

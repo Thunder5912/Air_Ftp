@@ -1,0 +1,9 @@
+AirFTP turns your Android phone into a lightweight, zero-dependency local FTP server with automatic mDNS / DNS-SD (_ftp._tcp.) discovery so VLC Player on Android TV or any FTP client on the same network can browse and stream your files without typing changing IP addresses.
+
+Key features:
+• Works on both Router Wi-Fi and Mobile Hotspot (SoftAP) — includes a direct mDNS responder bound to 224.0.0.251:5353 on hotspot and LAN interfaces so TVs can discover your phone even when Android's built-in NsdManager skips hotspot interfaces.
+• Embedded RFC 959 + RFC 3659 FTP server on port 2121 (configurable) with UTF-8 filenames, PASV/EPSV, MLSD/LIST, and byte-range REST seeking for smooth video scrubbing in VLC.
+• Customizable server name, shared folder scope (All Storage, Movies, Download, DCIM, Music), anonymous or username/password login, and read-only safety mode.
+• Persistent foreground service with ongoing Stop notification, Wi-Fi MulticastLock, and optional WakeLock for uninterrupted screen-off streaming.
+• Live connected client telemetry, real-time transfer speed, and filterable activity logs.
+• No ads, no trackers, no cloud servers, and no proprietary SDKs — all traffic stays on your local network.

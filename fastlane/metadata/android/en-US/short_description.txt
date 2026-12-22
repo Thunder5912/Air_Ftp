@@ -1,0 +1,1 @@
+Wi-Fi & hotspot FTP server with mDNS auto-discovery for VLC on Android TV
