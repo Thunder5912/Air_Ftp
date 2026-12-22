@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">AirFTP</string>
+    <string name="notification_channel_name">FTP Broadcast Service</string>
+    <string name="notification_channel_desc">Keeps the embedded Wi-Fi FTP server and mDNS auto-discovery running in the background.</string>
+    <string name="action_stop">Stop</string>
+    <string name="tab_broadcast">Broadcast</string>
+    <string name="tab_settings">Settings</string>
+    <string name="tab_activity">Activity</string>
+    <string name="status_live">LIVE</string>
+    <string name="status_starting">STARTING</string>
+    <string name="status_standby">STANDBY</string>
+    <string name="status_error">ERROR</string>
+    <string name="server_name_label">Server Name (mDNS / VLC)</string>
+    <string name="server_name_helper">Broadcast as _ftp._tcp. on your local Wi-Fi</string>
+    <string name="start_server">Start Server</string>
+    <string name="stop_server">Stop Server</string>
+    <string name="copy_url">Copy URL</string>
+    <string name="url_copied">FTP address copied to clipboard</string>
+    <string name="permission_storage_title">Storage Access Required</string>
+    <string name="permission_storage_desc">Grant All Files Access so VLC on your TV can browse and stream media from this phone.</string>
+    <string name="permission_grant">Grant Access</string>
+    <string name="permission_notif_title">Background Notification</string>
+    <string name="permission_notif_desc">Allow notifications so Android keeps the FTP server active when the screen turns off.</string>
+    <string name="vlc_tip_title">Find on Android TV (VLC)</string>
+    <string name="vlc_tip_body">Open VLC on your TV → Browse → Local Network → select %1$s. No IP typing required.</string>
+    <string name="no_clients_title">Waiting for VLC or FTP Client</string>
+    <string name="no_clients_desc">Start the broadcast and open VLC → Browse → Local Network on any TV or laptop connected to the same Wi-Fi.</string>
+    <string name="no_logs_title">No Activity Yet</string>
+    <string name="no_logs_desc">Server startup, mDNS broadcasts, and client file requests will appear here in real time.</string>
+</resources>

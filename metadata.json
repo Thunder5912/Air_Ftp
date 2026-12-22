@@ -1,0 +1,6 @@
+{
+  "name": "AirFTP",
+  "description": "Embedded Wi-Fi FTP server with mDNS/NSD auto-discovery for VLC on Android TV",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
