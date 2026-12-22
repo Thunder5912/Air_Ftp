@@ -36,12 +36,12 @@ import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.outlined.ReceiptLong
+import androidx.compose.material.icons.automirrored.outlined.ReceiptLong
+import androidx.compose.material.icons.automirrored.rounded.ReceiptLong
 import androidx.compose.material.icons.outlined.Tune
 import androidx.compose.material.icons.outlined.WifiTethering
 import androidx.compose.material.icons.rounded.DarkMode
 import androidx.compose.material.icons.rounded.LightMode
-import androidx.compose.material.icons.rounded.ReceiptLong
 import androidx.compose.material.icons.rounded.Tune
 import androidx.compose.material.icons.rounded.WifiTethering
 import androidx.compose.material3.Icon
@@ -128,8 +128,8 @@ private val Destinations = listOf(
     NavDestination(
         tab = AppTab.ACTIVITY,
         labelRes = R.string.tab_activity,
-        selectedIcon = Icons.Rounded.ReceiptLong,
-        unselectedIcon = Icons.Outlined.ReceiptLong,
+        selectedIcon = Icons.AutoMirrored.Rounded.ReceiptLong,
+        unselectedIcon = Icons.AutoMirrored.Outlined.ReceiptLong,
         testTag = "nav_activity"
     )
 )
