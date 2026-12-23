@@ -182,3 +182,9 @@ Tap **STOP** in AirFTP (or tap **Stop** directly on the persistent notification)
   - Ensure **Keep Wake Lock Active** is enabled in **Settings**, and disable aggressive OEM battery optimization for AirFTP if needed.
 - **Port already in use:**
   - Open **Settings**, change **FTP Port** (e.g., `2122`), and tap **Restart Server to Apply Settings**.
+ 
+  - ## Install & Auto-Update
+
+[<img src="https://github.com/ImranR98/Obtainium/blob/main/assets/graphics/badge_obtainium.png" alt="Get it on Obtainium" height="60">](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/Thunder5912/Air_Ftp)
+
+Or manually paste `https://github.com/Thunder5912/Air_Ftp` inside the Obtainium app.
